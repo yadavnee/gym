@@ -2,14 +2,13 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 
 const apiKey = process.env.GEMINI_API_KEY;
 
-if (!apiKey) {
-  console.warn("GEMINI_API_KEY not set — AI features will use fallback responses");
-}
-
 const genAI = apiKey ? new GoogleGenerativeAI(apiKey) : null;
 
 export function getGeminiModel(modelName: string = "gemini-2.0-flash") {
-  if (!genAI) return null;
+  if (!genAI) {
+    console.warn("GEMINI_API_KEY not set — AI features will use fallback responses");
+    return null;
+  }
   return genAI.getGenerativeModel({ model: modelName });
 }
 
