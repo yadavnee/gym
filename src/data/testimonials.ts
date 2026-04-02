@@ -1,0 +1,38 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: "Rahul K.",
+    role: "Software Engineer",
+    avatar: "RK",
+    rating: 5,
+    text: "Neeraj Fitness completely transformed my lifestyle. Lost 15kg in 4 months with their AI-powered workout plans. The trainers are incredible!",
+    result: "Lost 15kg in 4 months",
+  },
+  {
+    id: 2,
+    name: "Sneha D.",
+    role: "Marketing Manager",
+    avatar: "SD",
+    rating: 5,
+    text: "The AI diet planner is a game-changer. It adapts to my busy schedule and food preferences. Best investment I've made in my health.",
+    result: "Gained lean muscle",
+  },
+  {
+    id: 3,
+    name: "Aditya M.",
+    role: "College Student",
+    avatar: "AM",
+    rating: 5,
+    text: "As a student, the flexible membership plans are perfect. The gym atmosphere is unmatched — it feels like training in the future.",
+    result: "Built athletic physique",
+  },
+  {
+    id: 4,
+    name: "Kavita R.",
+    role: "Entrepreneur",
+    avatar: "KR",
+    rating: 5,
+    text: "The personalized approach here is unlike any gym I've been to. The AI chatbot helps me stay on track even on my busiest days.",
+    result: "Improved overall fitness",
+  },
+];

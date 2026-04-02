@@ -1,0 +1,32 @@
+export const trainers = [
+  {
+    id: 1,
+    name: "Arjun Mehta",
+    specialty: "Strength & Conditioning",
+    experience: "8+ Years",
+    image: "/images/trainer-1.png",
+    bio: "Former national-level powerlifter turned elite trainer. Specializes in building functional strength and athletic performance.",
+    certifications: ["NSCA-CSCS", "ACE-CPT", "Precision Nutrition L2"],
+    social: { instagram: "#", twitter: "#" },
+  },
+  {
+    id: 2,
+    name: "Priya Sharma",
+    specialty: "Yoga & Flexibility",
+    experience: "6+ Years",
+    image: "/images/trainer-2.png",
+    bio: "Certified yoga therapist with expertise in mobility training and injury rehabilitation through movement.",
+    certifications: ["RYT-500", "FMS Certified", "ACE-GFI"],
+    social: { instagram: "#", twitter: "#" },
+  },
+  {
+    id: 3,
+    name: "Vikram Singh",
+    specialty: "HIIT & CrossFit",
+    experience: "10+ Years",
+    image: "/images/trainer-3.png",
+    bio: "CrossFit Games competitor and metabolic conditioning specialist. Known for pushing limits and delivering results.",
+    certifications: ["CrossFit L3", "ISSA-CPT", "TRX Certified"],
+    social: { instagram: "#", twitter: "#" },
+  },
+];
