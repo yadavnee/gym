@@ -45,14 +45,20 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-[var(--text-secondary)] text-sm leading-relaxed mb-6 max-w-sm">
-              The next-generation fitness platform powered by AI. Transform your body, 
-              elevate your mind, and unlock your full potential with cutting-edge technology.
+              Fitness and training platform built by Neeraj Yadav with Gemini workout planning, nutrition calculators, transformation showcases, and member dashboards.
             </p>
             <div className="flex gap-3">
-              {[Globe, ExternalLink, Link2].map((Icon, i) => (
+              {[
+                { Icon: Globe, href: "https://github.com/yadavnee/gym", label: "GitHub Repository" },
+                { Icon: ExternalLink, href: "https://www.linkedin.com/in/neeraj-yadav-a53a84458/", label: "LinkedIn Profile" },
+                { Icon: Link2, href: "mailto:neerajjyadavv11@gmail.com", label: "Email Developer" },
+              ].map(({ Icon, href, label }) => (
                 <a
-                  key={i}
-                  href="#"
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
                   className="w-10 h-10 rounded-full bg-[var(--bg-glass)] border border-[var(--border-glass)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--neon-cyan)] hover:border-[rgba(0,240,255,0.3)] hover:shadow-[0_0_15px_rgba(0,240,255,0.2)] transition-all duration-300"
                 >
                   <Icon className="w-4 h-4" />
@@ -88,19 +94,15 @@ export default function Footer() {
           <div className="flex flex-wrap items-center gap-6 text-sm text-[var(--text-secondary)]">
             <span className="flex items-center gap-2">
               <Mail className="w-4 h-4 text-[var(--neon-cyan)]" />
-              contact@neerajfitness.com
-            </span>
-            <span className="flex items-center gap-2">
-              <Phone className="w-4 h-4 text-[var(--neon-cyan)]" />
-              +91 98765 43210
+              neerajjyadavv11@gmail.com
             </span>
             <span className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-[var(--neon-cyan)]" />
-              New Delhi, India
+              Mumbai, Maharashtra, India
             </span>
           </div>
           <p className="text-xs text-[var(--text-muted)]">
-            © {new Date().getFullYear()} Neeraj Fitness. All rights reserved.
+            © {new Date().getFullYear()} Neeraj Fitness · Built by Neeraj Yadav (B.Sc. Computer Science, Mumbai).
           </p>
         </div>
       </div>

@@ -17,34 +17,33 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Neeraj Fitness | AI-Powered Premium Gym & Fitness Platform",
+  title: "Neeraj Fitness | Gym & Training Platform by Neeraj Yadav",
   description:
-    "Transform your body and mind with Neeraj Fitness — the next-generation AI-powered gym platform. Personalized workouts, smart diet plans, expert trainers, and cutting-edge technology for your ultimate fitness journey.",
+    "Full-stack fitness and workout tracking web platform built by Neeraj Yadav with structured training programs, diet plans, transformation showcases, and member dashboards.",
   keywords: [
-    "Best Gym Website",
-    "Fitness Training AI",
-    "Workout Plans Online",
-    "AI Fitness Platform",
-    "Personal Training",
-    "Gym Near Me",
+    "Fitness Platform",
+    "Workout Plans",
+    "Nutrition Tracker",
+    "Strength Training",
     "Neeraj Fitness",
+    "Neeraj Yadav",
   ],
-  authors: [{ name: "Neeraj Fitness" }],
-  creator: "Neeraj Fitness",
+  authors: [{ name: "Neeraj Yadav", url: "https://github.com/yadavnee" }],
+  creator: "Neeraj Yadav",
   openGraph: {
-    title: "Neeraj Fitness | AI-Powered Premium Gym & Fitness Platform",
+    title: "Neeraj Fitness | Gym & Training Platform",
     description:
-      "Transform your body and mind with cutting-edge AI technology. Personalized workouts, smart diet plans, and world-class trainers.",
-    url: "https://neerajfitness.com",
+      "Full-stack fitness platform with structured workouts, nutrition coaching, and trainer profiles by Neeraj Yadav.",
+    url: "https://github.com/yadavnee/gym",
     siteName: "Neeraj Fitness",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Neeraj Fitness | AI-Powered Premium Gym",
+    title: "Neeraj Fitness | Gym & Training Platform",
     description:
-      "The future of fitness is here. AI workouts, smart nutrition, expert guidance.",
+      "Structured workout plans, nutrition coaching, and member analytics built by Neeraj Yadav.",
   },
   robots: {
     index: true,
@@ -72,13 +71,12 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "HealthClub",
               name: "Neeraj Fitness",
-              description:
-                "AI-powered premium gym and fitness platform",
-              url: "https://neerajfitness.com",
-              telephone: "+919876543210",
+              description: "Full-stack gym and workout platform built by Neeraj Yadav",
+              url: "https://github.com/yadavnee/gym",
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "New Delhi",
+                addressLocality: "Mumbai",
+                addressRegion: "Maharashtra",
                 addressCountry: "IN",
               },
               openingHours: "Mo-Sa 05:00-23:00, Su 07:00-21:00",

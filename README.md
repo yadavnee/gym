@@ -1,55 +1,24 @@
-# Neeraj Fitness | AI-Powered Premium Gym Platform
+# Neeraj Fitness — Full-Stack Gym & Coaching Platform
 
-![Neeraj Fitness](public/logo-placeholder.png) <!-- Update with actual logo if available -->
+Full-stack fitness and gym web application built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS 4**, **MongoDB (Mongoose)**, and **Google Gemini API** integration for structured workout & nutrition plans.
 
-Welcome to the future of fitness. **Neeraj Fitness** is a high-fidelity, futuristic digital fitness brand experience designed for Gen-Z and young professionals who demand excellence.
+- **Repository:** [github.com/yadavnee/gym](https://github.com/yadavnee/gym)
+- **Live URL:** [gym-neearj.vercel.app](https://gym-neearj.vercel.app) *(Note: Vercel Deployment Protection / Login gate must be disabled in Vercel Project Settings for public access)*
 
-## 🚀 Vision
-Built with a "Luxury Digital" aesthetic, Neeraj Fitness combines cutting-edge AI technology with premium UI/UX to deliver a world-class training experience.
+## Core Features
+- Dark-theme dashboard & landing experience built with Tailwind CSS 4 and Framer Motion
+- Gemini workout and meal plan endpoints backed by Mongoose models (`User`, `Workout`, `DietPlan`, `Contact`)
+- JWT authentication (`jose` + `bcryptjs`) and interactive Recharts progress analytics
 
-## ✨ Key Features
-- **Premium UI/UX**: Dark mode by default with neon accents, glassmorphism, and smooth Framer Motion animations.
-- **AI Fitness Chatbot**: 24/7 personal assistant for all your fitness queries.
-- **AI Workout & Diet Generators**: Personalized plans tailored to your specific goals and biology.
-- **Interactive Transformations**: Real-time before/after sliders showcasing our members' journeys.
-- **Responsive Design**: Pixel-perfect experience across mobile, tablet, and desktop.
-- **Secure Authentication**: JWT-based secure login and membership dashboard.
+## Local Setup
+```bash
+git clone https://github.com/yadavnee/gym.git
+cd gym
+npm install
+# Configure MONGODB_URI, JWT_SECRET, and GEMINI_API_KEY in .env.local
+npm run dev
+```
 
-## 🛠️ Technology Stack
-- **Frontend**: Next.js 16 (App Router), TailwindCSS 4, Framer Motion.
-- **Backend**: Node.js, MongoDB (Mongoose).
-- **AI Integration**: Google Generative AI (Gemini 2.0).
-- **Design**: Vanilla CSS & custom glassmorphism components.
-
-## 🏁 Getting Started
-
-### Prerequisites
-- Node.js 18+
-- MongoDB instance (local or Atlas)
-- Google Gemini API Key
-
-### Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/neeraj-fitness.git
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Set up environment variables (`.env.local`):
-   ```env
-   MONGODB_URI=your_mongodb_uri
-   JWT_SECRET=your_jwt_secret
-   GEMINI_API_KEY=your_gemini_api_key
-   ```
-4. Run the development server:
-   ```bash
-   npm run dev
-   ```
-
-## 📸 Screenshots
-*(Coming soon - Add your generated screenshots here)*
-
----
-Developed with ❤️ by the Neeraj Fitness Team
+## Developer
+**Neeraj Yadav** — B.Sc. Computer Science (2024–2027), Thakur College of Science & Commerce, Mumbai  
+[GitHub](https://github.com/yadavnee) · [LinkedIn](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) · [neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com)
