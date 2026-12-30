@@ -97,6 +97,10 @@ export default function Footer() {
               neerajjyadavv11@gmail.com
             </span>
             <span className="flex items-center gap-2">
+              <Phone className="w-4 h-4 text-[var(--neon-cyan)]" />
+              +91 84460 64681
+            </span>
+            <span className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-[var(--neon-cyan)]" />
               Mumbai, Maharashtra, India
             </span>

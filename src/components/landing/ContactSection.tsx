@@ -32,9 +32,9 @@ export default function ContactSection() {
   };
 
   const contactInfo = [
-    { icon: MapPin, label: "Visit Us", value: "123 Fitness Street, New Delhi, India" },
-    { icon: Phone, label: "Call Us", value: "+91 98765 43210" },
-    { icon: Mail, label: "Email Us", value: "contact@neerajfitness.com" },
+    { icon: MapPin, label: "Visit Us", value: "Mumbai, Maharashtra, India" },
+    { icon: Phone, label: "Call Us", value: "+91 84460 64681" },
+    { icon: Mail, label: "Email Us", value: "neerajjyadavv11@gmail.com" },
     { icon: Clock, label: "Hours", value: "Mon-Sat: 5AM - 11PM | Sun: 7AM - 9PM" },
   ];
 
@@ -90,9 +90,9 @@ export default function ContactSection() {
             <form onSubmit={handleSubmit} className="glass-card p-8 sm:p-10 border-t border-[var(--border-glow)]">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {[
-                  { name: "name", label: "Full Name", type: "text", placeholder: "John Doe", icon: User, width: "col-span-1" },
-                  { name: "email", label: "Email Address", type: "email", placeholder: "john@example.com", icon: Mail, width: "col-span-1" },
-                  { name: "phone", label: "Phone Number", type: "tel", placeholder: "+91 98765 43210", icon: Phone, width: "col-span-1 md:col-span-2" },
+                  { name: "name", label: "Full Name", type: "text", placeholder: "Neeraj Yadav", icon: User, width: "col-span-1" },
+                  { name: "email", label: "Email Address", type: "email", placeholder: "neerajjyadavv11@gmail.com", icon: Mail, width: "col-span-1" },
+                  { name: "phone", label: "Phone Number", type: "tel", placeholder: "+91 84460 64681", icon: Phone, width: "col-span-1 md:col-span-2" },
                 ].map((field) => (
                   <div key={field.name} className={field.width}>
                     <label className="block text-xs uppercase tracking-widest font-semibold text-[var(--text-secondary)] mb-2.5">
