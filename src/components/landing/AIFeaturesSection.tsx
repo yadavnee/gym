@@ -9,44 +9,44 @@ import NeonButton from "@/components/ui/NeonButton";
 const aiFeatures = [
   {
     icon: Bot,
-    title: "AI Fitness Chatbot",
-    description: "24/7 personal fitness assistant that answers questions, gives advice, and keeps you motivated on your journey.",
-    color: "#00f0ff",
+    title: "Training Assistant",
+    description: "Quick answers on exercise form, progressive overload pacing, and session scheduling from the studio floor.",
+    color: "#38bdf8",
     link: "/dashboard",
   },
   {
     icon: Dumbbell,
-    title: "AI Workout Generator",
-    description: "Generate personalized workout plans based on your goals, fitness level, and available equipment.",
-    color: "#a855f7",
+    title: "Workout Split Builder",
+    description: "Generate structured weekly training routines matched to your goals, experience level, and equipment.",
+    color: "#f59e0b",
     link: "/dashboard",
   },
   {
     icon: Salad,
-    title: "AI Diet Planner",
-    description: "Get custom meal plans tailored to your caloric needs, dietary preferences, and fitness objectives.",
-    color: "#22c55e",
+    title: "Diet & Macro Planner",
+    description: "Build daily meal targets tailored to calorie budgets, protein intake, and bodyweight goals.",
+    color: "#10b981",
     link: "/dashboard",
   },
   {
     icon: Calculator,
     title: "BMI Calculator",
-    description: "Instantly calculate your Body Mass Index with visual indicators and personalized health recommendations.",
+    description: "Calculate Body Mass Index with clear category ranges and tracking targets.",
     color: "#f97316",
     link: "/dashboard",
   },
   {
     icon: Target,
     title: "Goal Tracker",
-    description: "Set fitness goals and track your progress with beautiful charts and milestone celebrations.",
-    color: "#ec4899",
+    description: "Track weekly attendance, lift progression, and body measurement checkpoints.",
+    color: "#e11d48",
     link: "/dashboard",
   },
   {
     icon: Sparkles,
-    title: "Smart Recommendations",
-    description: "AI-powered suggestions for workouts, nutrition, and recovery based on your progress and patterns.",
-    color: "#3b82f6",
+    title: "Recovery & Recommendations",
+    description: "Practical workload adjustments for workouts, hydration, and rest days based on your recent logs.",
+    color: "#38bdf8",
     link: "/dashboard",
   },
 ];
@@ -54,17 +54,10 @@ const aiFeatures = [
 export default function AIFeaturesSection() {
   return (
     <section id="ai-features" className="section-padding relative overflow-hidden" style={{ background: "var(--bg-secondary)" }}>
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[var(--neon-cyan)] to-transparent" />
-      <div className="absolute inset-0 bg-dots-pattern opacity-30" />
-
-      {/* Ambient glows */}
-      <div className="absolute top-20 right-20 w-[300px] h-[300px] bg-[var(--neon-cyan)] rounded-full opacity-[0.05] blur-[120px]" />
-      <div className="absolute bottom-20 left-20 w-[300px] h-[300px] bg-[var(--neon-purple)] rounded-full opacity-[0.05] blur-[120px]" />
-
       <div className="container-custom relative z-10">
         <SectionHeading
-          subtitle="Powered by AI"
-          title="Intelligent Fitness Features"
+          subtitle="Member Tools"
+          title="Training & Nutrition Tools"
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
